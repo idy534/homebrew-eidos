@@ -33,7 +33,7 @@ trap cleanup EXIT
 
 echo "Downloading Eidos $VERSION ..."
 curl -fL --progress-bar -o "$TMP/$NAME" "$BASE/$NAME"
-if curl -fsSL -o "$TMP/$NAME.sha256" "$BASE/$NAME.sha256"; then
+if curl -fs -o "$TMP/$NAME.sha256" "$BASE/$NAME.sha256"; then
   (cd "$TMP" && shasum -a 256 -c "$NAME.sha256")
 else
   echo "WARNING: no .sha256 published for $VERSION; skipping checksum verification." >&2
