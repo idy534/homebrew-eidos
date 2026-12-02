@@ -1,6 +1,6 @@
 cask "eidos" do
-  version "0.5.7"
-  sha256 "4126500b5f9b560ecae93c351ea21589aef4415ba3694743fcdedaddefce5c1f"
+  version "0.5.8"
+  sha256 "ab6a08ad05744abb44058a287b501710f60398158e90860d1db8b7883196a745"
 
   url "https://github.com/idy534/Eidos/releases/download/v#{version}/Eidos-#{version}-mac-arm64.dmg"
   name "Eidos"
