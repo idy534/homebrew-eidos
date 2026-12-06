@@ -10,4 +10,4 @@ Eidos is currently unsigned and not notarized. The cask removes the quarantine f
 curl -fsSL https://raw.githubusercontent.com/idy534/homebrew-eidos/main/install.sh | bash
 ```
 
-Pin a version: `curl -fsSL <url> | EIDOS_VERSION=0.6.1 bash`.
+Pin a version: `curl -fsSL <url> | EIDOS_VERSION=0.6.2 bash`.
